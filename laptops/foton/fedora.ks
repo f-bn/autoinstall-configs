@@ -136,6 +136,7 @@ yq
 zoxide
 zram-generator-defaults
 zsh
+zsh-autosuggestions
 zstd
 
 -abrt*
