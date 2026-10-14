@@ -19,8 +19,8 @@ Complemented with dotfiles management via [`chezmoi`](https://github.com/f-bn/do
 
 | Device | Type | OS | Hardware | Configuration |
 |--------|------|----|----------| --------------|
-| **[buran](./desktops/buran/)** | Desktop | Fedora 44 | Custom gaming build | [Kickstart](./desktops/buran/fedora.ks) |
-| **[foton](./laptops/foton/)**  | Laptop | Fedora 44 | Thinkpad P14s Gen 5 (Intel) | [Kickstart](./laptops/foton/fedora.ks) |
+| **[buran](./desktops/buran/)** | Desktop | Fedora 45 | Custom gaming build | [Kickstart](./desktops/buran/fedora.ks) |
+| **[foton](./laptops/foton/)**  | Laptop | Fedora 45 | Thinkpad P14s Gen 5 (Intel) | [Kickstart](./laptops/foton/fedora.ks) |
 | **[soyuz](./servers/soyuz/)**  | Server | Fedora CoreOS 44 | Beelink SER5 PRO | [Ignition](./servers/soyuz/ignition.yaml) |
 
 > [!NOTE]
