@@ -1,4 +1,4 @@
-# Release: 44
+# Release: 45
 
 # - Installer options -
 text
@@ -87,6 +87,7 @@ gamemode
 gamescope
 gawk
 genisoimage
+gh
 gnome-extensions-app
 gnome-tweaks
 gnome-shell-extension-appindicator

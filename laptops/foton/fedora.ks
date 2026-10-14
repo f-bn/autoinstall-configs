@@ -1,4 +1,4 @@
-# Release: 44
+# Release: 45
 
 # - Installer options -
 text
@@ -85,6 +85,7 @@ fprintd-pam
 fzf
 gawk
 genisoimage
+gh
 gnome-extensions-app
 gnome-tweaks
 gnome-shell-extension-appindicator
