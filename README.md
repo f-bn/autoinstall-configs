@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/github/license/f-bn/unattended-configs)](./LICENSE)
 [![GitHub](https://img.shields.io/badge/Repository-GitHub-181717?logo=github)](https://github.com/f-bn/unattended-configs)
 
-This repository contains automated installation and provisioning configurations for my personal devices running on Linux (almost exclusively on Fedora).
+This repository contains automated installation and provisioning configurations for my personal devices running on Linux (exclusively on Fedora).
 
 Complemented with dotfiles management via [`chezmoi`](https://github.com/f-bn/dotfiles).
 
@@ -23,9 +23,6 @@ Complemented with dotfiles management via [`chezmoi`](https://github.com/f-bn/do
 | **[foton](./laptops/foton/)**  | Laptop | Fedora 45 | Thinkpad P14s Gen 5 (Intel) | [Kickstart](./laptops/foton/fedora.ks) |
 | **[soyuz](./servers/soyuz/)**  | Server | Fedora CoreOS 44 | Beelink SER5 PRO | [Ignition](./servers/soyuz/ignition.yaml) |
 
-> [!NOTE]
-> Previously used configurations are stored in the [archive](./archive/) folder.
-
 ## 🚀 Quick Start
 
 ### Desktops, Laptops & Servers
@@ -34,7 +31,6 @@ All physical installations leverage Ventoy's `autoinstall` plugin to automatical
 
 - **Fedora** - Kickstart format (`fedora.ks`)
 - **Fedora CoreOS** - Ignition format (`ignition.yaml`)
-- **Ubuntu (Desktop/Server)** - Subiquity format (`user-data`, inspired by Cloud-Init)
 
 #### Ventoy setup
 
@@ -79,11 +75,9 @@ Boot the USB key, select an ISO, and choose the desired automated installation o
 
 ## 📚 References
 
-- [Cloud-Init](https://cloud-init.io/)
 - [CoreOS Installer](https://coreos.github.io/coreos-installer/)
 - [Ignition](https://coreos.github.io/ignition/)
 - [Kickstart Documentation](https://pykickstart.readthedocs.io/en/latest/kickstart-docs.html)
-- [Ubuntu Autoinstall Reference](https://canonical-subiquity.readthedocs-hosted.com/en/latest/reference/autoinstall-reference.html)
 - [Ventoy](https://www.ventoy.net/en/index.html)
 - [Ventoy Autoinstall Plugin](https://www.ventoy.net/en/plugin_autoinstall.html)
 
