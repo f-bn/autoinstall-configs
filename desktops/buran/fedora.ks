@@ -34,7 +34,7 @@ xconfig --startxonboot
 
 # - Users and groups -
 rootpw --lock
-user --name=fbobin --gecos="Florian Bobin" --groups="docker,gamemode,systemd-journal,wheel" --shell="/usr/bin/zsh" --password="dev" --plaintext
+user --name=fbobin --gecos="Florian Bobin" --groups="docker,systemd-journal,wheel" --shell="/usr/bin/zsh" --password="dev" --plaintext
 
 # - Authentication -
 authselect select local with-pam-u2f with-pam-u2f-2fa with-mdns4
@@ -73,6 +73,7 @@ repo --name=rpmfusion-nonfree-updates --metalink=https://mirrors.rpmfusion.org/m
 
 aria2
 bind-utils
+butane
 cascadia-fonts-all
 chezmoi
 distrobox
@@ -83,7 +84,6 @@ fastfetch
 fd-find
 fdk-aac-free
 fzf
-gamemode
 gamescope
 gawk
 genisoimage
@@ -105,15 +105,17 @@ lm_sensors
 mangohud
 moby-engine
 mycli
+neovim
 nmap
 nmap-ncat
+nodejs26
 ntsync-autoload
 nvme-cli
 oo7-cli
 pamu2fcfg
 pgcli
 qemu-img
-qemu-kvm-core
+qemu-kvm
 ripgrep
 rpmfusion-free-release
 rpmfusion-nonfree-release
@@ -126,10 +128,8 @@ strace
 systemd-container
 tcpdump
 tio
-tldr
 tree
 uv
-vim-enhanced
 wget2-wget
 wireguard-tools
 yamllint
@@ -149,6 +149,7 @@ zstd
 -gnome-maps
 -gnome-system-monitor
 -gnome-tour
+-gnome-user-share
 -gnome-weather
 -malcontent-control
 -mediawriter
@@ -168,29 +169,17 @@ services --disabled=auditd.service,docker.service,flatpak-add-fedora-repos.servi
 # - Post Installation -
 %post --erroronfail --logfile=/var/log/anaconda/post-installation.log --interpreter=/usr/bin/bash
 
-# Third-party packages
-tee /etc/yum.repos.d/vscode.repo << 'EOF'
-[vscode]
-name=Visual Studio Code
-baseurl=https://packages.microsoft.com/yumrepos/vscode
-enabled=1
-gpgcheck=1
-gpgkey=https://packages.microsoft.com/keys/microsoft.asc
-EOF
-dnf install -y code
-
 # Flatpaks
 FLATPAK_APPS=(
     "be.alexandervanhee.gradia"
     "com.bitwarden.desktop"
     "com.discordapp.Discord"
     "com.github.tchx84.Flatseal"
-    "com.heroicgameslauncher.hgl"
+    "com.steamgriddb.SGDBoop"
     "com.usebottles.bottles"
     "com.vysp3r.ProtonPlus"
     "io.github.ilya_zlobintsev.LACT"
     "net.nokyan.Resources"
-    "org.gnome.Fractal"
     "org.jeffvli.feishin"
     "org.musicbrainz.Picard"
     "org.nicotine_plus.Nicotine"

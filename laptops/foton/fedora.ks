@@ -72,6 +72,7 @@ repo --name=rpmfusion-nonfree-updates --metalink=https://mirrors.rpmfusion.org/m
 
 aria2
 bind-utils
+butane
 cascadia-fonts-all
 chezmoi
 distrobox
@@ -105,15 +106,17 @@ libva-utils
 lm_sensors
 moby-engine
 mycli
+neovim
 nmap
 nmap-ncat
+nodejs26
 nvme-cli
 oo7-cli
 pamu2fcfg
 pgcli
 powertop
 qemu-img
-qemu-kvm-core
+qemu-kvm
 ripgrep
 rpmfusion-free-release
 rpmfusion-nonfree-release
@@ -126,10 +129,8 @@ strace
 systemd-container
 tcpdump
 tio
-tldr
 tree
 uv
-vim-enhanced
 wget2-wget
 wireguard-tools
 yamllint
@@ -149,6 +150,7 @@ zstd
 -gnome-maps
 -gnome-system-monitor
 -gnome-tour
+-gnome-user-share
 -gnome-weather
 -malcontent-control
 -mediawriter
@@ -168,17 +170,6 @@ services --disabled=auditd.service,docker.service,flatpak-add-fedora-repos.servi
 # - Post Installation -
 %post --erroronfail --logfile=/var/log/anaconda/post-installation.log --interpreter=/usr/bin/bash
 
-# Third-party packages
-tee /etc/yum.repos.d/vscode.repo << 'EOF'
-[vscode]
-name=Visual Studio Code
-baseurl=https://packages.microsoft.com/yumrepos/vscode
-enabled=1
-gpgcheck=1
-gpgkey=https://packages.microsoft.com/keys/microsoft.asc
-EOF
-dnf install -y code
-
 # Flatpaks
 FLATPAK_APPS=(
     "be.alexandervanhee.gradia"
@@ -187,7 +178,6 @@ FLATPAK_APPS=(
     "com.github.tchx84.Flatseal"
     "com.usebottles.bottles"
     "net.nokyan.Resources"
-    "org.gnome.Fractal"
     "org.jeffvli.feishin"
     "org.musicbrainz.Picard"
     "org.nicotine_plus.Nicotine"
