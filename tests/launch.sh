@@ -11,10 +11,10 @@ Launch a Fedora virtual machine for testing 'kickstart' configuration.
 
 Arguments:
   DEVICE     Device name (values: buran, foton)
-  VERSION    Fedora release version (e.g. 44)
+  VERSION    Fedora release version (e.g. 45)
 
 Example:
-  launch.sh buran 44
+  launch.sh buran 45
 
 EOF
 }
