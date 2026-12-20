@@ -21,7 +21,7 @@ Complemented with dotfiles management via [`chezmoi`](https://github.com/f-bn/do
 |--------|------|----|----------| --------------|
 | **[buran](./desktops/buran/)** | Desktop | Fedora 45 | Custom gaming build | [Kickstart](./desktops/buran/fedora.ks) |
 | **[foton](./laptops/foton/)**  | Laptop | Fedora 45 | Thinkpad P14s Gen 5 (Intel) | [Kickstart](./laptops/foton/fedora.ks) |
-| **[soyuz](./servers/soyuz/)**  | Server | Fedora CoreOS 44 | Beelink SER5 PRO | [Ignition](./servers/soyuz/ignition.yaml) |
+| **[soyuz](./servers/soyuz/)**  | Server | Fedora CoreOS 45 | Beelink SER5 PRO | [Ignition](./servers/soyuz/ignition.yaml) |
 
 ## 🚀 Quick Start
 
@@ -48,7 +48,7 @@ Create the following structure in the Ventoy partition:
 │
 /ventoy/
 └── ventoy.json
-fedora-44.iso
+fedora-45.iso
 ...
 ```
 
